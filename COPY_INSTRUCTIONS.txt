@@ -1,0 +1,6 @@
+// Bu dosyayı manuel kopyalayın:
+// FROM: /mnt/user-data/outputs/App.jsx (Claude tarafından oluşturuldu)
+// TO:   C:\Users\mami5\OneDrive\Masaüstü\venueos\src\App.jsx
+//
+// Veya aşağıdaki Python scriptini çalıştırın:
+// python copy_app.py
